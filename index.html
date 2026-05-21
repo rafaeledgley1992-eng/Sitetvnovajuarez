@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+<meta name="description" content="TV Nova Juarez - A melhor IPTV do Brasil com canais abertos e fechados, filmes, séries, futebol e muito mais. Qualidade HD e estabilidade garantida." />
+<meta name="keywords" content="IPTV, TV Nova Juarez, canais, futebol, filmes, séries, assistir tv online" />
+<meta name="author" content="TV Nova Juarez" />
+<title>TV Nova Juarez | A Melhor IPTV do Brasil</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0A0A0A;
+    color: #E5E5E5;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #1A1A1A;
+}
+::-webkit-scrollbar-thumb {
+    background: #F5B800;
+    border-radius: 10px;
+}
+
+/* Header Moderno */
+.header {
+    background: rgba(10, 10, 10, 0.95);
+    backdrop-filter: blur(12px);
+    padding: 16px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(245, 184, 0, 0.3);
+    transition: all 0.3s;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 0 20px rgba(245, 184, 0, 0.6);
+    border: 2px solid #F5B800;
+}
+
+.logo-text {
+    font-size: 1.6rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #F5B800, #FFD966);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    letter-spacing: -0.5px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: #F0F0F0;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: 0.2s;
+    position: relative;
+}
+
+.nav-links a:after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background: #F5B800;
+    transition: 0.3s;
+}
+
+.nav-links a:hover:after {
+    width: 100%;
+}
+
+.nav-links a:hover {
+    color: #F5B800;
+}
+
+.mobile-menu-btn {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #F5B800;
+}
+
+/* Hero Section Moderno */
+.hero-modern {
+    min-height: 85vh;
+    background: linear-gradient(125deg, #0A0A0A 0%, #121212 100%);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 20px;
+    overflow: hidden;
+}
+
+.hero-modern:before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(245,184,0,0.15) 0%, rgba(0,0,0,0) 70%);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.hero-content {
+    max-width: 1000px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-badge {
+    display: inline-block;
+    background: rgba(245, 184, 0, 0.2);
+    padding: 8px 20px;
+    border-radius: 60px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #F5B800;
+    margin-bottom: 25px;
+    border: 1px solid rgba(245,184,0,0.4);
+}
+
+.hero-modern h1 {
+    font-size: 3.8rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, #FFFFFF, #F5B800);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-desc {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: #CCCCCC;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn-primary {
+    background: #F5B800;
+    padding: 14px 36px;
+    border-radius: 60px;
+    font-weight: 700;
+    color: #0A0A0A;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(245,184,0,0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-5px);
+    background: #FFD233;
+    box-shadow: 0 15px 30px rgba(245,184,0,0.4);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #F5B800;
+    padding: 12px 34px;
+    border-radius: 60px;
+    font-weight: 700;
+    color: #F5B800;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    background: #F5B800;
+    color: #0A0A0A;
+    transform: translateY(-3px);
+}
+
+/* Seções */
+.section-wrap {
+    padding: 80px 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.section-title span {
+    color: #F5B800;
+    border-bottom: 3px solid #F5B800;
+    padding-bottom: 8px;
+}
+
+/* Player Premium */
+.player-container {
+    background: #121212;
+    border-radius: 32px;
+    padding: 12px;
+    box-shadow: 0 25px 45px -12px rgba(0,0,0,0.8);
+    border: 1px solid rgba(245,184,0,0.5);
+}
+
+.player-styled {
+    width: 100%;
+    height: auto;
+    min-height: 540px;
+    border-radius: 24px;
+    background: #000;
+    outline: none;
+}
+
+/* Grid planos premium */
+.plans-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 35px;
+    margin-top: 20px;
+}
+
+.plan-card {
+    background: #111111;
+    border-radius: 28px;
+    padding: 35px 25px;
+    transition: 0.3s;
+    border: 1px solid #222;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.plan-card:hover {
+    transform: translateY(-12px);
+    border-color: #F5B800;
+    box-shadow: 0 30px 40px -15px rgba(245,184,0,0.2);
+}
+
+.plan-card.featured {
+    border: 2px solid #F5B800;
+    background: linear-gradient(145deg, #131313, #0D0D0D);
+}
+
+.plan-icon {
+    font-size: 48px;
+    color: #F5B800;
+    margin-bottom: 20px;
+}
+
+.plan-price {
+    font-size: 2.7rem;
+    font-weight: 800;
+    color: #F5B800;
+    margin: 20px 0;
+}
+
+.plan-features {
+    list-style: none;
+    margin: 25px 0;
+    text-align: left;
+    padding: 0 15px;
+}
+
+.plan-features li {
+    margin: 12px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.plan-features i {
+    color: #F5B800;
+    width: 24px;
+}
+
+/* cards recursos */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.feature-item {
+    background: #121212;
+    padding: 32px 24px;
+    border-radius: 28px;
+    text-align: center;
+    transition: 0.2s;
+    border-bottom: 3px solid transparent;
+}
+
+.feature-item:hover {
+    border-bottom-color: #F5B800;
+    background: #181818;
+}
+
+.feature-item i {
+    font-size: 48px;
+    color: #F5B800;
+    margin-bottom: 20px;
+}
+
+.news-ticker {
+    background: #0F0F0F;
+    border-radius: 80px;
+    padding: 18px 30px;
+    border-left: 6px solid #F5B800;
+    font-weight: 500;
+    overflow: hidden;
+    white-space: nowrap;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.3);
+}
+
+.ticker-content {
+    display: inline-block;
+    animation: scrollTicker 28s linear infinite;
+    font-size: 1rem;
+}
+
+@keyframes scrollTicker {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+}
+
+.ticker-wrapper {
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+/* tutorial section */
+.tutorial-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.tutorial-card {
+    flex: 1;
+    min-width: 320px;
+    background: #111;
+    border-radius: 32px;
+    padding: 15px;
+    transition: 0.2s;
+    border: 1px solid #2A2A2A;
+}
+
+.tutorial-card iframe {
+    width: 100%;
+    height: 260px;
+    border-radius: 20px;
+    border: none;
+}
+
+/* contato e rodapé */
+.footer {
+    background: #050505;
+    padding: 60px 5% 30px;
+    border-top: 1px solid rgba(245,184,0,0.3);
+    margin-top: 60px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.footer-col h3 {
+    color: #F5B800;
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+}
+
+.footer-col p, .footer-col a {
+    color: #BBB;
+    line-height: 1.7;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.footer-col a:hover {
+    color: #F5B800;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.social-icons a {
+    background: #1E1E1E;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    transition: 0.2s;
+}
+
+.social-icons a:hover {
+    background: #F5B800;
+    color: #000;
+    transform: translateY(-3px);
+}
+
+.copyright {
+    text-align: center;
+    padding-top: 40px;
+    margin-top: 40px;
+    border-top: 1px solid #1E1E1E;
+    color: #777;
+}
+
+.float-wpp {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #25D366;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    color: white;
+    text-decoration: none;
+    box-shadow: 0 5px 20px rgba(37,211,102,0.5);
+    z-index: 999;
+    transition: 0.2s;
+}
+
+.float-wpp:hover {
+    transform: scale(1.1);
+    background: #20b859;
+}
+
+@media (max-width: 900px) {
+    .nav-links {
+        display: none;
+    }
+    .mobile-menu-btn {
+        display: block;
+    }
+    .hero-modern h1 {
+        font-size: 2.4rem;
+    }
+    .section-title {
+        font-size: 1.9rem;
+    }
+    .player-styled {
+        min-height: 280px;
+    }
+    .ticker-content {
+        animation: scrollTicker 20s linear infinite;
+    }
+}
+
+.mobile-nav-active {
+    display: flex !important;
+    flex-direction: column;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: #0A0A0A;
+    backdrop-filter: blur(20px);
+    padding: 30px;
+    gap: 25px;
+    border-bottom: 2px solid #F5B800;
+    z-index: 1000;
+}
+
+/* glow effect on active */
+.btn-whatsapp-glow {
+    background: #25D366;
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+    <div class="logo-area">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%23F5B800'/%3E%3Ctext x='50' y='68' font-size='42' text-anchor='middle' fill='black' font-weight='bold'%3ETV%3C/text%3E%3C/svg%3E" alt="Logo TV Nova Juarez" class="logo-img">
+        <span class="logo-text">TV NOVA JUAREZ</span>
+    </div>
+    <nav>
+        <div class="nav-links" id="navLinks">
+            <a href="#inicio">INÍCIO</a>
+            <a href="#tv-ao-vivo">TV AO VIVO</a>
+            <a href="#planos">PLANOS</a>
+            <a href="#tutoriais">TUTORIAIS</a>
+            <a href="#contato-footer">CONTATO</a>
+        </div>
+        <div class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+</header>
+
+<section id="inicio" class="hero-modern">
+    <div class="hero-content">
+        <div class="hero-badge"><i class="fas fa-trophy"></i> +5.000 clientes satisfeitos</div>
+        <h1>A Revolução da TV Digital<br><span style="color:#F5B800;">é aqui</span></h1>
+        <p class="hero-desc">Canais abertos e fechados, filmes, séries, futebol ao vivo, capoeira, canais religiosos, plataformas de streaming e muito mais em Full HD com estabilidade premium.</p>
+        <div class="btn-group">
+            <a href="https://wa.me/5521977519001" target="_blank" class="btn-primary"><i class="fab fa-whatsapp"></i> ASSINAR AGORA</a>
+            <a href="#tv-ao-vivo" class="btn-outline"><i class="fas fa-play-circle"></i> VER DEMO</a>
+        </div>
+    </div>
+</section>
+
+<section id="tv-ao-vivo" class="section-wrap">
+    <div class="section-title"><span>📺 TV NOVA JUAREZ</span> AO VIVO</div>
+    <div class="player-container">
+        <video id="hlsPlayer" class="player-styled" controls autoplay muted poster="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=800&auto=format">
+            <source src="#" type="application/x-mpegURL">
+        </video>
+    </div>
+    <div style="margin-top: 20px; text-align: center; background: #0E0E0E; padding: 12px; border-radius: 60px;">
+        <i class="fas fa-check-circle" style="color:#F5B800;"></i> Qualidade HD • Baixa latência • 24/7 no ar
+    </div>
+</section>
+
+<section class="section-wrap" style="padding-top: 0;">
+    <div class="news-ticker">
+        <div class="ticker-wrapper">
+            <div class="ticker-content">
+                🎉 TV NOVA JUAREZ • Futebol ao vivo • Série A • Libertadores • Filmes e séries • Suporte 24h • Planos a partir de R$25 • Instalação gratuita • 📲 Atendimento via WhatsApp • Compatível com Smart TV, TV Box, Fire Stick, Celular & PC • 🚀 Assine já!
+                &nbsp;&nbsp;✦&nbsp;&nbsp; 🎉 TV NOVA JUAREZ • Futebol ao vivo • Série A • Libertadores • Filmes e séries • Suporte 24h • Planos a partir de R$25 • Instalação gratuita • 📲 Atendimento via WhatsApp • Compatível com Smart TV, TV Box, Fire Stick, Celular & PC • 🚀 Assine já!
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="planos" class="section-wrap">
+    <div class="section-title"><span>💰 ESCOLHA</span> SEU PLANO</div>
+    <div class="plans-grid">
+        <div class="plan-card">
+            <div class="plan-icon"><i class="fas fa-rocket"></i></div>
+            <h3>PLANO MENSAL</h3>
+            <div class="plan-price">R$ 25<small style="font-size:1rem;">/mês</small></div>
+            <ul class="plan-features">
+                <li><i class="fas fa-check-circle"></i> +2.500 canais</li>
+                <li><i class="fas fa-check-circle"></i> Futebol + PPV</li>
+                <li><i class="fas fa-check-circle"></i> Filmes e séries atualizados</li>
+                <li><i class="fas fa-check-circle"></i> Suporte via WhatsApp</li>
+                <li><i class="fas fa-check-circle"></i> Apps para todas as plataformas</li>
+            </ul>
+            <a href="https://wa.me/5521977519001" target="_blank" class="btn-primary" style="background:#F5B800; color:#000; width:80%; display:inline-block;">QUERO ASSINAR</a>
+        </div>
+        <div class="plan-card featured">
+            <div class="plan-icon"><i class="fas fa-crown"></i></div>
+            <h3>PLANO SEMESTRAL</h3>
+            <div class="plan-price">R$ 120<small style="font-size:1rem;">/6 meses</small></div>
+            <ul class="plan-features">
+                <li><i class="fas fa-check-circle"></i> Todos benefícios mensal</li>
+                <li><i class="fas fa-check-circle"></i> 2 telas simultâneas</li>
+                <li><i class="fas fa-check-circle"></i> Canais adultos com senha</li>
+                <li><i class="fas fa-check-circle"></i> Guia de programação EPG</li>
+                <li><i class="fas fa-check-circle"></i> Suporte prioritário</li>
+            </ul>
+            <a href="https://wa.me/5521977519001" target="_blank" class="btn-primary" style="background:#F5B800;">ECONOMIZE JÁ</a>
+        </div>
+        <div class="plan-card">
+            <div class="plan-icon"><i class="fas fa-tv"></i></div>
+            <h3>COMPATIBILIDADE TOTAL</h3>
+            <ul class="plan-features">
+                <li><i class="fab fa-android"></i> Android TV / TV Box</li>
+                <li><i class="fab fa-apple"></i> iOS / iPhone / iPad</li>
+                <li><i class="fas fa-fire"></i> Fire TV Stick / FireOS</li>
+                <li><i class="fas fa-desktop"></i> Windows / Mac</li>
+                <li><i class="fas fa-tv"></i> Smart TV (LG/Samsung)</li>
+            </ul>
+            <div class="plan-price" style="font-size:1.7rem;">Multi-dispositivos</div>
+        </div>
+    </div>
+</section>
+
+<section id="recursos" class="section-wrap">
+    <div class="section-title"><span>🎯 DIFERENCIAIS</span> TV NOVA JUAREZ</div>
+    <div class="feature-grid">
+        <div class="feature-item"><i class="fas fa-hdmi"></i><h3>Qualidade Full HD/4K</h3><p>Imagem cristalina e estabilidade mesmo em alta demanda.</p></div>
+        <div class="feature-item"><i class="fas fa-headset"></i><h3>Suporte 24/7</h3><p>Equipe técnica no WhatsApp para instalação e dúvidas.</p></div>
+        <div class="feature-item"><i class="fas fa-futbol"></i><h3>Esportes & PPV</h3><p>Todos os jogos, UFC, Boxe e eventos exclusivos.</p></div>
+        <div class="feature-item"><i class="fas fa-film"></i><h3>Plataformas + Séries</h3><p>Acesso aos melhores conteúdos on demand.</p></div>
+        <div class="feature-item"><i class="fas fa-church"></i><h3>Canais Religiosos</h3><p>Conteúdo gospel, capoeira, música e variedades.</p></div>
+        <div class="feature-item"><i class="fas fa-child"></i><h3>Desenhos + Infantil</h3><p>Programação completa para toda família.</p></div>
+    </div>
+</section>
+
+<section id="tutoriais" class="section-wrap">
+    <div class="section-title"><span>📱 COMO INSTALAR</span> TUTORIAIS</div>
+    <div class="tutorial-grid">
+        <div class="tutorial-card">
+            <iframe src="https://www.youtube.com/embed/jfKfPfyJRdk" title="Tutorial Instalação Android" loading="lazy"></iframe>
+            <h3 style="margin-top: 15px; text-align: center;">📲 Instalação no Android / TV Box</h3>
+        </div>
+        <div class="tutorial-card">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Tutorial Firestick e Smart TV" loading="lazy"></iframe>
+            <h3 style="margin-top: 15px; text-align: center;">🔥 Configurar Fire Stick / Smart TV</h3>
+        </div>
+    </div>
+</section>
+
+<footer id="contato-footer" class="footer">
+    <div class="footer-content">
+        <div class="footer-col">
+            <h3><i class="fas fa-tv"></i> TV NOVA JUAREZ</h3>
+            <p>A melhor experiência IPTV do Brasil, com mais de 2000 canais, filmes e séries a um clique.</p>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/tvnovajuarez_tnj" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://youtube.com/@tvnovajuarez23" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://wa.me/5521977519001" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h3>CONTATO</h3>
+            <p><i class="fab fa-whatsapp"></i> (21) 97751-9001</p>
+            <p><i class="fab fa-instagram"></i> @tvnovajuarez_tnj</p>
+            <p><i class="fab fa-youtube"></i> TV Nova Juarez</p>
+            <p><i class="fas fa-envelope"></i> suporte@tvnovajuarez.com.br</p>
+        </div>
+        <div class="footer-col">
+            <h3>LINKS RÁPIDOS</h3>
+            <a href="#inicio"><i class="fas fa-chevron-right"></i> Início</a>
+            <a href="#planos"><i class="fas fa-chevron-right"></i> Planos</a>
+            <a href="#tutoriais"><i class="fas fa-chevron-right"></i> Tutoriais</a>
+            <a href="https://wa.me/5521977519001" target="_blank"><i class="fas fa-headset"></i> Suporte WhatsApp</a>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>© 2025 TV NOVA JUAREZ IPTV - Todos os direitos reservados. Entretenimento de qualidade para toda família.</p>
+        <p style="font-size: 0.8rem;">www.tvnovajuarez.com.br</p>
+    </div>
+</footer>
+
+<a href="https://wa.me/5521977519001" target="_blank" class="float-wpp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+<script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('mobileMenuBtn');
+    const navLinks = document.getElementById('navLinks');
+    if(menuBtn) {
+        menuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('mobile-nav-active');
+        });
+    }
+    // Close mobile nav on link click
+    const navItems = document.querySelectorAll('.nav-links a');
+    navItems.forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.classList.remove('mobile-nav-active');
+        });
+    });
+
+    // HLS Player Implementation
+    const videoElement = document.getElementById('hlsPlayer');
+    const streamUrl = 'https://stmv2.webtvninjas.com.br/tvnovajuarez/tvnovajuarez/playlist.m3u8';
+    
+    if (videoElement) {
+        if (Hls.isSupported()) {
+            const hls = new Hls({
+                maxBufferLength: 30,
+                maxMaxBufferLength: 60,
+                enableWorker: true,
+                lowLatencyMode: true,
+                backBufferLength: 30
+            });
+            hls.loadSource(streamUrl);
+            hls.attachMedia(videoElement);
+            hls.on(Hls.Events.MANIFEST_PARSED, function() {
+                videoElement.play().catch(e => console.log("Auto-play bloqueado:", e));
+            });
+            hls.on(Hls.Events.ERROR, function (event, data) {
+                console.error("HLS error: ", data);
+                if (data.fatal) {
+                    switch(data.type) {
+                        case Hls.ErrorTypes.NETWORK_ERROR:
+                            hls.startLoad();
+                            break;
+                        case Hls.ErrorTypes.MEDIA_ERROR:
+                            hls.recoverMediaError();
+                            break;
+                        default:
+                            break;
+                    }
+                }
+            });
+        } else if (videoElement.canPlayType('application/vnd.apple.mpegurl')) {
+            videoElement.src = streamUrl;
+            videoElement.addEventListener('loadedmetadata', () => {
+                videoElement.play().catch(e => console.log("Play error:", e));
+            });
+        } else {
+            console.warn("HLS não suportado neste navegador");
+            videoElement.controls = true;
+            videoElement.innerHTML = '<source src="https://stmv2.webtvninjas.com.br/tvnovajuarez/tvnovajuarez/playlist.m3u8" type="application/x-mpegURL">';
+        }
+    }
+
+    // Smooth scroll behavior para todos os links internos
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const href = this.getAttribute('href');
+            if(href !== "#" && href !== "") {
+                const target = document.querySelector(href);
+                if(target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+        });
+    });
+</script>
+</body>
+</html>
